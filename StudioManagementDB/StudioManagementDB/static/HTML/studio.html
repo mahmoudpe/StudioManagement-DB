@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Studio & Equipment Manager</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../CSS/studio.css">
+     <link rel="stylesheet" href="../CSS/global.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h1>Artisan Studio</h1>
+                <p>The Digital Gallery</p>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html" class="nav-link">
+                    <span class="material-symbols-outlined">dashboard</span>
+                    Dashboard
+                </a>
+
+                <a href="studio.html" class="nav-link active">
+                    <span class="material-symbols-outlined">precision_manufacturing</span>
+                    Studios & Equipment
+                </a>
+
+                <a href="workshop.html" class="nav-link">
+                    <span class="material-symbols-outlined">event_note</span>
+                    Workshop Scheduler
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span class="material-symbols-outlined">person</span>
+                    Artist Portal
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span class="material-symbols-outlined">inventory_2</span>
+                    Inventory
+                </a>
+
+            </nav>
+
+        </aside>
+
+        <!-- Main -->
+        <div class="main-wrapper">
+
+            <!-- Header -->
+            <header class="topbar">
+
+
+                <div class="topbar-right">
+
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYr-j5Xcfoge-hnkOgtW7rcJLap7mCaVbd5ypDd-Exm1uLKtugsgk4hsOQ1aaYT4-QcTrT368FARiYbovmi0ElFjMxC3SxTQ-Tyx51BcOcz453A9E2GwNN0bhmIo-I4GrJk6a5SngjzXt1JVQ2ggiPcz1FFTD0YMeNqcToaTNxjLq4YPutBRnhViXAR1qA6CY3P4LhCe1GYFIYlzBJkAMdJXkwwZiLNo6rrLzWiLl72IDuswVzauSImSVqqyO5mDXvL12p36aure8"
+                        class="avatar">
+
+                </div>
+
+            </header>
+
+            <!-- Content -->
+            <main class="content">
+
+                <!-- Header -->
+                <div class="page-header">
+
+                    <div>
+                        <h2>Studios & Assets</h2>
+                        <p>Manage your professional artisanal workspaces.</p>
+                    </div>
+
+                    <!-- OPEN MODAL BUTTON -->
+                    <button class="primary-btn" id="openModalBtn">
+
+                        <span class="material-symbols-outlined">
+                            add
+                        </span>
+
+                        REGISTER NEW STUDIO
+
+                    </button>
+
+                </div>
+
+                <!-- Studios -->
+                <section>
+
+                    <div class="section-header">
+
+                        <h3>Existing Studios</h3>
+
+                        <div class="section-actions">
+
+                            <button>
+                                <span class="material-symbols-outlined">
+                                    filter_list
+                                </span>
+                            </button>
+
+                            <button>
+                                <span class="material-symbols-outlined">
+                                    sort
+                                </span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Cards -->
+                    <div class="studio-grid">
+
+                        <!-- Card -->
+                        <div class="studio-card">
+
+                            <div class="card-top">
+
+                                <div>
+                                    <span class="studio-id">
+                                        ID: ST-001
+                                    </span>
+
+                                    <h4>The Sculpture Atrium</h4>
+                                </div>
+
+                                <span class="badge occupied">
+                                    Occupied
+                                </span>
+
+                            </div>
+
+                            <div class="card-bottom">
+
+                                <div>
+                                    <p class="small-label">
+                                        Max Occupancy
+                                    </p>
+
+                                    <p class="value">
+                                        12 Artists
+                                    </p>
+                                </div>
+
+                                <div class="card-status">
+                                    8/12 Active
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Card -->
+                        <div class="studio-card">
+
+                            <div class="card-top">
+
+                                <div>
+                                    <span class="studio-id">
+                                        ID: ST-002
+                                    </span>
+
+                                    <h4>Pottery Loft</h4>
+                                </div>
+
+                                <span class="badge available">
+                                    Available
+                                </span>
+
+                            </div>
+
+                            <div class="card-bottom">
+
+                                <div>
+                                    <p class="small-label">
+                                        Max Occupancy
+                                    </p>
+
+                                    <p class="value">
+                                        08 Artists
+                                    </p>
+                                </div>
+
+                                <div class="card-muted">
+                                    0/8 Active
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Card -->
+                        <div class="studio-card">
+
+                            <div class="card-top">
+
+                                <div>
+                                    <span class="studio-id">
+                                        ID: ST-003
+                                    </span>
+
+                                    <h4>Digital Media Suite</h4>
+                                </div>
+
+                                <span class="badge maintenance">
+                                    Maintenance
+                                </span>
+
+                            </div>
+
+                            <div class="card-bottom">
+
+                                <div>
+                                    <p class="small-label">
+                                        Max Occupancy
+                                    </p>
+
+                                    <p class="value">
+                                        05 Artists
+                                    </p>
+                                </div>
+
+                                <div class="card-muted">
+                                    Closed
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <!-- MODAL -->
+    <div class="modal-overlay" id="studioModal">
+
+        <div class="modal">
+
+            <!-- Header -->
+            <div class="modal-header">
+
+                <div>
+
+                    <h2>Add New Studio</h2>
+
+                    <p>
+                        Define a new creative space in the Artisan Digital Gallery.
+                    </p>
+
+                </div>
+
+                <button class="close-btn" id="closeModalBtn">
+
+                    <span class="material-symbols-outlined">
+                        close
+                    </span>
+
+                </button>
+
+            </div>
+
+            <!-- Body -->
+            <div class="modal-body">
+
+                <!-- Studio Name -->
+                <div class="form-group">
+
+                    <label>Studio Name</label>
+
+                    <input type="text" placeholder="e.g., The Pottery Loft">
+
+                </div>
+
+                <!-- Grid -->
+                <div class="form-grid">
+
+                    <!-- Category -->
+                    <div class="form-group">
+
+                        <label>Primary Craft Category</label>
+
+                        <select>
+                            <option>Pottery & Ceramics</option>
+                            <option>Painting & Fine Art</option>
+                            <option>Digital Media</option>
+                            <option>Textiles & Weaving</option>
+                            <option>Woodworking</option>
+                            <option>Metalwork</option>
+                        </select>
+
+                    </div>
+
+                    <!-- Occupancy -->
+                    <div class="form-group">
+
+                        <label>Max Occupancy</label>
+
+                        <input type="number" value="12">
+
+                    </div>
+
+                </div>
+
+                <!-- Equipment -->
+                <div class="equipment-section">
+
+                    <div class="equipment-header">
+
+                        <label>Equipment Checklist</label>
+
+                        <button>+ Add Custom Tool</button>
+
+                    </div>
+
+                    <div class="equipment-grid">
+
+                        <label class="equipment-item">
+                            <input type="checkbox">
+                            Electric Kiln
+                        </label>
+
+                        <label class="equipment-item">
+                            <input type="checkbox">
+                            Pottery Wheels
+                        </label>
+
+                        <label class="equipment-item">
+                            <input type="checkbox">
+                            Glaze Station
+                        </label>
+
+                        <label class="equipment-item">
+                            <input type="checkbox">
+                            Wedging Table
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Footer -->
+            <div class="modal-footer">
+
+                <button class="cancel-btn" id="cancelModalBtn">
+                    Cancel
+                </button>
+
+                <button class="submit-btn">
+                    Register Studio
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JS -->
+    <script src="../JS/studio.js"></script>
+
+</body>
+
+</html>

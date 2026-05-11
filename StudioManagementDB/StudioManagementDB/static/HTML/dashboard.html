@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Studio Dashboard</title>
+
+    <link rel="stylesheet" href="../CSS/dashboard.css">
+    <link rel="stylesheet" href="../CSS/global.css">
+
+
+
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h1>Artisan Studio</h1>
+                <p>The Digital Gallery</p>
+            </div>
+
+            <nav>
+
+                <a href="#" class="nav-item active">
+                    <span class="material-symbols-outlined">dashboard</span>
+                    Dashboard
+                </a>
+
+                <a href="studio.html" class="nav-item">
+                    <span class="material-symbols-outlined">precision_manufacturing</span>
+                    Studios & Equipment
+                </a>
+
+                <a href="workshop.html" class="nav-item">
+                    <span class="material-symbols-outlined">event_note</span>
+                    Workshop Scheduler
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">person</span>
+                    Artist Portal
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">inventory_2</span>
+                    Inventory
+                </a>
+
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar"></header>
+
+            <section class="content">
+
+                <div class="page-header">
+                    <h2>Studio Overview</h2>
+                    <p>A summarized pulse of the artisanal community.</p>
+                </div>
+
+                <!-- Stats -->
+                <div class="stats-grid">
+
+                    <div class="card">
+                        <h4>Existing Studios</h4>
+                        <h1>08</h1>
+                        <p>Active across 3 floors</p>
+                    </div>
+
+                    <div class="card">
+                        <h4>Upcoming Workshops</h4>
+                        <h1>12</h1>
+                        <p>Scheduled this month</p>
+                    </div>
+
+                    <div class="card">
+                        <h4>Total Members</h4>
+                        <h1>248</h1>
+                        <p>Growth +12% vs LY</p>
+                    </div>
+
+                    <div class="card">
+                        <h4>Total Tools</h4>
+                        <h1>1,150</h1>
+                        <p>94% current availability</p>
+                    </div>
+
+                    <div class="card">
+                        <h4>Total Artists</h4>
+                        <h1>34</h1>
+                        <p>Resident & Guest artists</p>
+                    </div>
+
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="recent-section">
+
+                    <div class="recent-header">
+                        <h3>Recent Activity</h3>
+                        <button>Browse Archives</button>
+                    </div>
+
+                    <div class="activity-list">
+
+                        <div class="activity-card">
+
+                            <div class="activity-left">
+
+                                <div class="icon-box">
+                                    <span class="material-symbols-outlined">architecture</span>
+                                </div>
+
+                                <div>
+                                    <h4>The Sculpture Atrium</h4>
+                                    <p>ID: #S-ATR-01</p>
+                                </div>
+
+                            </div>
+
+                            <div class="status occupied">
+                                Occupied
+                            </div>
+
+                        </div>
+
+                        <div class="activity-card">
+
+                            <div class="activity-left">
+
+                                <div class="icon-box">
+                                    <span class="material-symbols-outlined">potted_plant</span>
+                                </div>
+
+                                <div>
+                                    <h4>Pottery Loft</h4>
+                                    <p>ID: #S-PLT-04</p>
+                                </div>
+
+                            </div>
+
+                            <div class="status available">
+                                Available
+                            </div>
+
+                        </div>
+
+                        <div class="activity-card">
+
+                            <div class="activity-left">
+
+                                <div class="icon-box">
+                                    <span class="material-symbols-outlined">computer</span>
+                                </div>
+
+                                <div>
+                                    <h4>Digital Media Suite</h4>
+                                    <p>ID: #S-DMS-02</p>
+                                </div>
+
+                            </div>
+
+                            <div class="status maintenance">
+                                Maintenance
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
