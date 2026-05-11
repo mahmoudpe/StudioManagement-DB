@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Workshops | Artisan Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Material+Symbols+Outlined" rel="stylesheet"/>
+
+<link rel="stylesheet" href="../CSS/workshop.css"/>
+<link rel="stylesheet" href="../CSS/dashboard.css"/>
+
+
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- SIDEBAR -->
+<div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h1>Artisan Studio</h1>
+                <p>The Digital Gallery</p>
+            </div>
+
+            <nav>
+
+                <a href="#" class="nav-item active">
+                    <span class="material-symbols-outlined">dashboard</span>
+                    Dashboard
+                </a>
+
+                <a href="studio.html" class="nav-item">
+                    <span class="material-symbols-outlined">precision_manufacturing</span>
+                    Studios & Equipment
+                </a>
+
+                <a href="workshop.html" class="nav-item">
+                    <span class="material-symbols-outlined">event_note</span>
+                    Workshop Scheduler
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">person</span>
+                    Artist Portal
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">inventory_2</span>
+                    Inventory
+                </a>
+
+            </nav>
+
+        </aside>
+
+<!-- MAIN -->
+<div class="main">
+
+<!-- TOP BAR -->
+<header class="topbar">
+  <h2>Workshops</h2>
+
+  <button id="open-add-workshop" class="btn">
+    + New Workshop
+  </button>
+</header>
+
+<!-- CONTENT -->
+<section class="content">
+
+  <div class="card">
+    <h3>Pottery I: Throwing</h3>
+    <p>Pottery Loft</p>
+    <p>Oct 2, 2024</p>
+  </div>
+
+  <div class="card">
+    <h3>Sculpting Basics</h3>
+    <p>Sculpture Atrium</p>
+    <p>Oct 4, 2024</p>
+  </div>
+
+  <div class="card">
+    <h3>Advanced Kiln Tech</h3>
+    <p>Pottery Loft</p>
+    <p>Oct 9, 2024</p>
+  </div>
+
+  <div class="card">
+    <h3>Glass Blowing Intro</h3>
+    <p>Glass Studio</p>
+    <p>Oct 16, 2024</p>
+  </div>
+
+</section>
+
+</div>
+</div>
+
+<!-- BACKDROP -->
+<div id="backdrop" class="backdrop"></div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+
+  <div class="modal-box">
+
+    <div class="modal-header">
+      <h3>Add Workshop</h3>
+      <button id="close-modal">✕</button>
+    </div>
+
+    <div class="modal-body">
+      <input type="text" placeholder="Workshop Name"/>
+      <select>
+        <option>Choose Studio</option>
+        <option>Pottery Loft</option>
+        <option>Sculpture Atrium</option>
+      </select>
+
+      <input type="date"/>
+      <input type="time"/>
+      <input type="text" placeholder="Instructor"/>
+    </div>
+
+    <div class="modal-footer">
+      <button id="cancel-modal">Cancel</button>
+      <button class="btn primary">Save Workshop</button>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="../JS/workshop.js"></script>
+</body>
+</html>
